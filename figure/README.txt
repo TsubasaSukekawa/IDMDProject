@@ -1,0 +1,1 @@
+Figure are saved on this folder when main.ipynb is runned.
